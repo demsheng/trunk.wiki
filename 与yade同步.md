@@ -14,16 +14,16 @@ git remote add yade https://github.com/yade/trunk
 git fetch yade
 ```
 
-‘yade’相当于一个别名 
-查看本地项目目录： git remote -v 
+`yade` 相当于一个别名 
+查看本地项目目录： `git remote -v`
 
 3. 合并 
 
 ```
     git checkout master 
-    git merge sri/master 
+    git merge yade/master 
     如果有冲突的话，需要丢掉本地分支： 
-    git reset –hard sri/master 
+    git reset –hard yade/master 
 ```
 
 4. 这时你的当前本地的项目变成和原作者的主项目一样了，可以把它提交到你的GitHub库 

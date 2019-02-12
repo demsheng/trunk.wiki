@@ -42,5 +42,5 @@ git push origin --tags
 6. 修改远程仓库地址
 
 ```
-    git remote set-url origin git@demsheng.github.com:demsheng/trunk.gi
+    git remote set-url origin git@demsheng.github.com:demsheng/trunk.git
 ```
